@@ -95,6 +95,23 @@ p { margin-bottom: 12px; }
 .context-grid article { padding: 18px; border: 1px solid #dce7ee; border-radius: 16px; background: #fff; }
 .context-grid p { margin: 0; }
 
+.source-hero { margin: 28px 0 24px; padding: clamp(28px, 5vw, 56px); border: 1px solid #dce9f1; border-radius: 26px; background: linear-gradient(130deg, #eaf4fb 0%, #f7fbfe 72%); }
+.source-hero > p:not(.eyebrow) { max-width: 760px; color: #596159; }
+.source-hero h1 em { color: #28688f; font-style: normal; }
+.source-note { padding: 14px 18px; border: 1px solid #e2ebf1; border-radius: 14px; background: rgba(255,255,255,0.82); font-size: 0.9rem; }
+.back-link { display: inline-block; margin-top: 4px; font-weight: 700; text-decoration: none; }
+.back-link:hover, .source-entry a:hover { text-decoration: underline; }
+.source-list { display: grid; gap: 12px; padding: 10px 0 38px; }
+.source-entry { display: grid; grid-template-columns: 58px 1fr; align-items: start; gap: 14px; padding: 18px 20px; border: 1px solid #dce7ee; border-radius: 16px; background: #fff; box-shadow: 0 5px 16px rgba(35,75,105,0.035); scroll-margin-top: 20px; transition: border-color 160ms ease, background-color 160ms ease; }
+.source-entry:target { border: 2px solid #91b9d1; background: #eff7fc; }
+.source-entry h2 { margin: 0 0 6px; font-size: 1.05rem; letter-spacing: 0; }
+.source-entry p { margin: 0 0 8px; color: #596159; }
+.source-entry a { font-weight: 700; text-decoration: none; }
+.source-id { display: grid; width: 50px; height: 50px; place-items: center; border-radius: 16px; color: #28688f; background: #eaf4fb; font-size: 0.78rem; font-weight: 800; }
+.source-entry .source-date { margin: 6px 0 0; color: #626862; font-size: 0.8rem; }
+
+.error-page { min-height: 0; grid-template-columns: 1fr; }
+
 .site-footer { margin-top: 20px; padding: 18px 0 28px; border-top: 1px solid #d9e6ef; color: #626862; font-size: 0.86rem; }
 .site-footer p { margin: 0; }
 
@@ -113,6 +130,7 @@ p { margin-bottom: 12px; }
   .role-grid, .context-grid { grid-template-columns: 1fr; }
   .role-grid article { min-height: 0; }
   .power-grid { grid-template-columns: 1fr; }
+  .source-hero { margin-top: 18px; padding: 30px 24px; border-radius: 20px; }
 }
 
 @media (max-width: 600px) {
@@ -121,6 +139,8 @@ p { margin-bottom: 12px; }
   .party-card summary { grid-template-columns: 52px 1fr; padding-right: 38px; }
   .party-tag { width: 46px; height: 46px; border-radius: 14px; }
   .main-nav { gap: 5px 10px; }
+  .source-entry { grid-template-columns: 46px 1fr; gap: 12px; padding: 16px; }
+  .source-id { width: 46px; height: 46px; border-radius: 14px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
